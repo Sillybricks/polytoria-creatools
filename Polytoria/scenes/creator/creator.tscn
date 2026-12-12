@@ -166,10 +166,6 @@ PopupMenu/styles/panel = SubResource("StyleBoxFlat_1juwm")
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c7ht3"]
 bg_color = Color(0.039215688, 0.039215688, 0.039215688, 0.2509804)
-corner_radius_top_left = 4
-corner_radius_top_right = 4
-corner_radius_bottom_right = 4
-corner_radius_bottom_left = 4
 
 [sub_resource type="ButtonGroup" id="ButtonGroup_v0rtd"]
 resource_name = "RibbonGroup"
@@ -321,10 +317,6 @@ VBoxContainer/constants/separation = 5
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2ib2a"]
 bg_color = Color(0, 0, 0, 0.2509804)
-corner_radius_top_left = 16
-corner_radius_top_right = 16
-corner_radius_bottom_right = 16
-corner_radius_bottom_left = 16
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_obxwt"]
 bg_color = Color(0, 0, 0, 0.2509804)
@@ -352,10 +344,6 @@ TabContainer/styles/panel = SubResource("StyleBoxFlat_obxwt")
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wlglv"]
 bg_color = Color(0, 0, 0, 1)
-corner_radius_top_left = 16
-corner_radius_top_right = 16
-corner_radius_bottom_right = 16
-corner_radius_bottom_left = 16
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0tvsp"]
 bg_color = Color(0.14901961, 0.14901961, 0.14901961, 1)
@@ -1060,8 +1048,6 @@ custom_minimum_size = Vector2(0, 420)
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_right = 200.0
-offset_bottom = 428.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = SubResource("Theme_byekl")

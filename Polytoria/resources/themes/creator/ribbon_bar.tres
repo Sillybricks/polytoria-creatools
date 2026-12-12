@@ -2,10 +2,6 @@
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1juwm"]
 bg_color = Color(1, 1, 1, 0.2509804)
-corner_radius_top_left = 6
-corner_radius_top_right = 6
-corner_radius_bottom_right = 6
-corner_radius_bottom_left = 6
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ohlc5"]
 content_margin_left = 8.0
@@ -15,10 +11,6 @@ content_margin_bottom = 6.0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_blgnk"]
 bg_color = Color(0, 0, 0, 0.2509804)
-corner_radius_top_left = 10
-corner_radius_top_right = 10
-corner_radius_bottom_right = 10
-corner_radius_bottom_left = 10
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_40iam"]
 content_margin_left = 8.0
@@ -75,10 +67,6 @@ content_margin_top = 6.0
 content_margin_right = 6.0
 content_margin_bottom = 6.0
 bg_color = Color(0.12156863, 0.12156863, 0.12156863, 0.2509804)
-corner_radius_top_left = 16
-corner_radius_top_right = 16
-corner_radius_bottom_right = 16
-corner_radius_bottom_left = 16
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_it5bq"]
 
