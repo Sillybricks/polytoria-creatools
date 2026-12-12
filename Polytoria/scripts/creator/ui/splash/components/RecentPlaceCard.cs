@@ -6,6 +6,7 @@ using Godot;
 using Humanizer;
 using Polytoria.Creator.Managers;
 using Polytoria.Datamodel.Creator;
+using Polytoria.Datamodel.Resources;
 
 namespace Polytoria.Creator.UI.Splashes.Components;
 
@@ -15,18 +16,36 @@ public partial class RecentPlaceCard : Button
 	public RecentPlaceList ListUI { get; set; } = null!;
 
 	[Export] private Label _placeTitleLabel = null!;
+	[Export] private TextureRect _placeIconRect = null!;
 	[Export] private Label _recentOpenLabel = null!;
 	[Export] private MenuButton _menuLabel = null!;
+	private PTImageAsset _iconAsset = new();
 
 	public override void _Ready()
 	{
 		_placeTitleLabel.Text = Data.PlaceName;
 		_recentOpenLabel.Text = Data.LastOpened.Humanize();
 
+		if (Data.IconID is not null)
+        {
+			_iconAsset.ImageID = (uint)Data.IconID;
+        }
+
+		if (_iconAsset.Resource != null)
+		{
+			OnThumbnailLoaded(_iconAsset.Resource);
+		}
+		_iconAsset.ResourceLoaded += OnThumbnailLoaded;
+
 		PopupMenu menu = _menuLabel.GetPopup();
 		menu.IdPressed += OnMenu;
 
 		base._Ready();
+	}
+
+	private void OnThumbnailLoaded(Resource resource)
+	{
+		_placeIconRect.Texture = (Texture2D)resource;
 	}
 
 	private async void OnMenu(long id)

@@ -30,7 +30,7 @@ corner_radius_bottom_left = 8
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_6mc4u"]
 
-[node name="RecentPlaceCard" type="Button" unique_id=1793532866 node_paths=PackedStringArray("_placeTitleLabel", "_recentOpenLabel", "_menuLabel")]
+[node name="RecentPlaceCard" type="Button" unique_id=1793532866 node_paths=PackedStringArray("_placeTitleLabel", "_placeIconRect", "_recentOpenLabel", "_menuLabel")]
 custom_minimum_size = Vector2(0, 80)
 anchors_preset = 10
 anchor_right = 1.0
@@ -41,6 +41,7 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_raaus")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_6mc4u")
 script = ExtResource("1_6mc4u")
 _placeTitleLabel = NodePath("HBoxContainer/VBoxContainer/Label")
+_placeIconRect = NodePath("HBoxContainer/Panel/TextureRect")
 _recentOpenLabel = NodePath("HBoxContainer/VBoxContainer/HBoxContainer/Label2")
 _menuLabel = NodePath("HBoxContainer/MenuButton")
 
