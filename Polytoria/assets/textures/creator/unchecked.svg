@@ -1,9 +1,9 @@
 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g clip-path="url(#clip0_3607_97)">
-<rect width="24" height="24" rx="4" fill="#333333"/>
+<g clip-path="url(#clip0_211_19)">
+<rect x="0.5" y="0.5" width="23" height="23" rx="3.5" fill="black" fill-opacity="0.1" stroke="#800000"/>
 </g>
 <defs>
-<clipPath id="clip0_3607_97">
+<clipPath id="clip0_211_19">
 <rect width="24" height="24" fill="white"/>
 </clipPath>
 </defs>

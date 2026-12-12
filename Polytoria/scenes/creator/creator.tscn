@@ -15,6 +15,7 @@
 [ext_resource type="Script" uid="uid://c4g1dpfwjvae5" path="res://scripts/creator/ui/ribbon/RibbonToolButton.cs" id="8_c8w7j"]
 [ext_resource type="Texture2D" uid="uid://4n14p76bkw70" path="res://assets/textures/ui-icons/camera.svg" id="8_q8usk"]
 [ext_resource type="Texture2D" uid="uid://bsg2b8blnr0ny" path="res://assets/textures/creator/ribbon/rotate.svg" id="9_it5bq"]
+[ext_resource type="Theme" uid="uid://y64oynrvcrlw" path="res://resources/themes/creator/ribbon_bar.tres" id="10_2ib2a"]
 [ext_resource type="Texture2D" uid="uid://bhcmiy3o6eest" path="res://assets/textures/creator/ribbon/scale.svg" id="10_c8w7j"]
 [ext_resource type="Script" uid="uid://dvr4of2s1oioc" path="res://scripts/creator/ui/SnappingMenu.cs" id="13_0tvsp"]
 [ext_resource type="Texture2D" uid="uid://cxegnipp80454" path="res://assets/textures/creator/ribbon/paint.svg" id="15_8cbqn"]
@@ -42,12 +43,25 @@
 [ext_resource type="PackedScene" uid="uid://dccewf7osrg82" path="res://scenes/creator/popups/search/search.tscn" id="38_ce354"]
 [ext_resource type="PackedScene" uid="uid://dauvdi8d2yqpy" path="res://scenes/creator/wizard/introduction_wizard.tscn" id="39_dfqoe"]
 [ext_resource type="PackedScene" uid="uid://b7voaj38vy8xd" path="res://scenes/creator/docks/bottombar/console_filters.tscn" id="40_console_filters"]
-[ext_resource type="Script" path="res://scripts/creator/ui/Splitter.cs" id="50_splitr"]
-[ext_resource type="Script" path="res://scripts/creator/ui/layout/CollapsiblePanel.cs" id="50_colpnl"]
-[ext_resource type="Script" path="res://scripts/creator/ui/docking/DockHost.cs" id="50_dckhst"]
-[ext_resource type="Script" path="res://scripts/creator/ui/docking/DockTabBar.cs" id="50_dcktab"]
-[ext_resource type="Script" path="res://scripts/creator/ui/docking/DockRegion.cs" id="50_dckrgn"]
-[ext_resource type="Script" path="res://scripts/creator/ui/docking/DockDragSurface.cs" id="50_dckprv"]
+[ext_resource type="Script" uid="uid://dic2cpi34g1ea" path="res://scripts/creator/ui/layout/CollapsiblePanel.cs" id="50_colpnl"]
+[ext_resource type="Script" uid="uid://bmm123qhsgtu3" path="res://scripts/creator/ui/docking/DockHost.cs" id="50_dckhst"]
+[ext_resource type="Script" uid="uid://bqxjr61u8nvtd" path="res://scripts/creator/ui/docking/DockDragSurface.cs" id="50_dckprv"]
+[ext_resource type="Script" uid="uid://ho2s0swpci3q" path="res://scripts/creator/ui/docking/DockRegion.cs" id="50_dckrgn"]
+[ext_resource type="Script" uid="uid://c0j16x8ade372" path="res://scripts/creator/ui/docking/DockTabBar.cs" id="50_dcktab"]
+[ext_resource type="Script" uid="uid://b77xyxbluuo61" path="res://scripts/creator/ui/Splitter.cs" id="50_splitr"]
+
+[sub_resource type="Gradient" id="Gradient_r1hsb"]
+interpolation_mode = 1
+offsets = PackedFloat32Array(0, 0.20646766, 0.40049753, 0.619403, 0.82835823)
+colors = PackedColorArray(0.36078432, 0.80784315, 0.98039216, 1, 0.95686275, 0.6627451, 0.7176471, 1, 1, 1, 1, 1, 0.95686275, 0.6627451, 0.7176471, 1, 0.36078432, 0.80784315, 0.98039216, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_o131s"]
+gradient = SubResource("Gradient_r1hsb")
+width = 512
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_am5we"]
+texture = SubResource("GradientTexture2D_o131s")
+modulate_color = Color(0.60608494, 0.60608506, 0.60608494, 1)
 
 [sub_resource type="FontVariation" id="FontVariation_khfyn"]
 variation_opentype = {
@@ -68,7 +82,7 @@ content_margin_bottom = 4.0
 bg_color = Color(0.211765, 0.211765, 0.211765, 1)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yfi7h"]
-bg_color = Color(0.078431375, 0.078431375, 0.078431375, 1)
+bg_color = Color(0.078431375, 0.078431375, 0.078431375, 0.2509804)
 
 [sub_resource type="Theme" id="Theme_yfi7h"]
 resource_name = "MenuTheme"
@@ -157,74 +171,6 @@ corner_radius_top_right = 4
 corner_radius_bottom_right = 4
 corner_radius_bottom_left = 4
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ohlc5"]
-content_margin_left = 8.0
-content_margin_top = 6.0
-content_margin_right = 8.0
-content_margin_bottom = 6.0
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_blgnk"]
-bg_color = Color(0.08, 0.08, 0.08, 1)
-corner_radius_top_left = 6
-corner_radius_top_right = 6
-corner_radius_bottom_right = 6
-corner_radius_bottom_left = 6
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_40iam"]
-content_margin_left = 8.0
-content_margin_top = 4.0
-content_margin_right = 8.0
-content_margin_bottom = 4.0
-bg_color = Color(0.211765, 0.211765, 0.211765, 1)
-corner_radius_top_left = 6
-corner_radius_top_right = 6
-corner_radius_bottom_right = 6
-corner_radius_bottom_left = 6
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_40iam"]
-content_margin_left = 8.0
-content_margin_top = 4.0
-content_margin_right = 8.0
-content_margin_bottom = 4.0
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nen57"]
-content_margin_left = 6.0
-content_margin_top = 6.0
-content_margin_right = 6.0
-content_margin_bottom = 6.0
-bg_color = Color(0.12156863, 0.12156863, 0.12156863, 1)
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(0.16078432, 0.16078432, 0.16078432, 1)
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_it5bq"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p3aol"]
-bg_color = Color(0.0862745, 0.0862745, 0.0862745, 1)
-corner_radius_top_left = 1
-corner_radius_top_right = 1
-corner_radius_bottom_right = 1
-corner_radius_bottom_left = 1
-expand_margin_left = 1.0
-expand_margin_right = 1.0
-
-[sub_resource type="Theme" id="Theme_blgnk"]
-resource_name = "RibbonTheme"
-Button/styles/hover = SubResource("StyleBoxFlat_1juwm")
-Button/styles/normal = SubResource("StyleBoxEmpty_ohlc5")
-Button/styles/pressed = SubResource("StyleBoxFlat_blgnk")
-CheckBox/constants/h_separation = 7
-CheckBox/styles/hover = SubResource("StyleBoxFlat_40iam")
-CheckBox/styles/hover_pressed = SubResource("StyleBoxFlat_40iam")
-CheckBox/styles/normal = SubResource("StyleBoxEmpty_40iam")
-CheckBox/styles/pressed = SubResource("StyleBoxEmpty_40iam")
-PanelContainer/styles/panel = SubResource("StyleBoxFlat_nen57")
-PopupPanel/styles/panel = SubResource("StyleBoxEmpty_it5bq")
-VSeparator/constants/separation = 8
-VSeparator/styles/separator = SubResource("StyleBoxFlat_p3aol")
-
 [sub_resource type="ButtonGroup" id="ButtonGroup_v0rtd"]
 resource_name = "RibbonGroup"
 
@@ -247,6 +193,13 @@ corner_radius_bottom_left = 6
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qdfx8"]
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_blgnk"]
+bg_color = Color(0, 0, 0, 0.2509804)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2f6vt"]
 bg_color = Color(0.14902, 0.14902, 0.14902, 1)
 corner_radius_top_left = 6
@@ -268,20 +221,32 @@ ItemList/styles/panel = SubResource("StyleBoxFlat_2f6vt")
 ItemList/styles/selected = SubResource("StyleBoxFlat_blgnk")
 ItemList/styles/selected_focus = SubResource("StyleBoxFlat_blgnk")
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u51la"]
-bg_color = Color(0.14902, 0.14902, 0.14902, 1)
-border_width_left = 2
-border_color = Color(0.08627451, 0.08627451, 0.08627451, 1)
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_obxwt"]
+color = Color(0, 0, 0, 0)
 
 [sub_resource type="Theme" id="Theme_4pher"]
 resource_name = "SideTheme"
-PanelContainer/styles/panel = SubResource("StyleBoxFlat_u51la")
+PanelContainer/styles/panel = SubResource("StyleBoxLine_obxwt")
+VBoxContainer/constants/separation = 5
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5xv5o"]
-bg_color = Color(0.12156863, 0.12156863, 0.12156863, 1)
-border_width_left = 2
-border_width_right = 2
-border_color = Color(0.16078432, 0.16078432, 0.16078432, 1)
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2ib2a"]
+bg_color = Color(0, 0, 0, 0.2509804)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ui57e"]
+bg_color = Color(0, 0, 0, 0.2509804)
+corner_radius_top_left = 16
+corner_radius_top_right = 16
+corner_radius_bottom_right = 16
+corner_radius_bottom_left = 16
+
+[sub_resource type="Theme" id="Theme_j3mx3"]
+resource_name = "PanelBody"
+PanelContainer/styles/panel = SubResource("StyleBoxFlat_2ib2a")
+TabContainer/styles/panel = SubResource("StyleBoxFlat_ui57e")
 
 [sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_0tvsp"]
 
@@ -339,21 +304,29 @@ TabContainer/styles/tab_selected = SubResource("StyleBoxFlat_je108")
 TabContainer/styles/tab_unselected = SubResource("StyleBoxFlat_i1txp")
 TabContainer/styles/tabbar_background = SubResource("StyleBoxEmpty_xdd36")
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ubkni"]
-bg_color = Color(0.08627451, 0.08627451, 0.08627451, 1)
-border_color = Color(0.08627451, 0.08627451, 0.08627451, 1)
-expand_margin_bottom = 3.0
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5ay1h"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8cbqn"]
 content_margin_left = 8.0
 content_margin_top = 8.0
 content_margin_right = 8.0
 content_margin_bottom = 8.0
-bg_color = Color(0.12, 0.12, 0.12, 1)
+bg_color = Color(0.12156863, 0.12156863, 0.12156863, 0.2509804)
 corner_radius_top_left = 8
 corner_radius_top_right = 8
 corner_radius_bottom_right = 8
 corner_radius_bottom_left = 8
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5ay1h"]
+content_margin_left = 8.0
+content_margin_top = 4.0
+content_margin_right = 8.0
+content_margin_bottom = 4.0
+bg_color = Color(0.08627451, 0.08627451, 0.08627451, 0.2509804)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y8rg4"]
 resource_name = "FooterTheme"
@@ -435,8 +408,7 @@ PanelContainer/styles/panel = SubResource("StyleBoxFlat_lvyc2")
 [node name="Creator" type="Node" unique_id=679959250]
 script = ExtResource("1_it5bq")
 
-[node name="GUI" type="Control" parent="." unique_id=1603506389]
-layout_mode = 3
+[node name="GUI" type="Panel" parent="." unique_id=1446422458]
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
@@ -445,6 +417,7 @@ grow_vertical = 2
 focus_mode = 1
 mouse_filter = 1
 theme = ExtResource("2_a562s")
+theme_override_styles/panel = SubResource("StyleBoxTexture_am5we")
 script = ExtResource("1_657cn")
 
 [node name="Menu" type="PanelContainer" parent="GUI" unique_id=1227770931]
@@ -465,7 +438,6 @@ mouse_filter = 2
 theme_override_constants/separation = 0
 
 [node name="Poly" type="MenuButton" parent="GUI/Menu/Layout/MenuButtons" unique_id=584138618]
-self_modulate = Color(0.34901962, 0.34901962, 0.34901962, 1)
 custom_minimum_size = Vector2(40, 0)
 layout_mode = 2
 focus_mode = 2
@@ -608,13 +580,14 @@ stretch_mode = 5
 
 [node name="Ribbon" type="PanelContainer" parent="GUI" unique_id=1618057786]
 layout_mode = 1
-anchors_preset = 10
+anchors_preset = -1
 anchor_right = 1.0
-offset_top = 32.0
-offset_bottom = 116.0
+offset_left = 8.0
+offset_top = 40.0
+offset_right = -8.0
 grow_horizontal = 2
 mouse_filter = 2
-theme = SubResource("Theme_blgnk")
+theme = ExtResource("10_2ib2a")
 script = ExtResource("2_40iam")
 _ribbonGroup = SubResource("ButtonGroup_v0rtd")
 
@@ -631,7 +604,6 @@ button_pressed = true
 action_mode = 0
 button_group = SubResource("ButtonGroup_v0rtd")
 script = ExtResource("8_c8w7j")
-ToolMode = null
 
 [node name="Icon" type="TextureRect" parent="GUI/Ribbon/Buttons/Select" unique_id=75873074]
 layout_mode = 1
@@ -985,8 +957,6 @@ custom_minimum_size = Vector2(0, 420)
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_right = 200.0
-offset_bottom = 428.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = SubResource("Theme_byekl")
@@ -1037,12 +1007,12 @@ layout_mode = 1
 anchors_preset = -1
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_top = 116.0
+offset_top = 132.0
 offset_bottom = -23.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
-theme_override_constants/separation = 0
+theme_override_constants/separation = 4
 theme_override_icons/grabber = ExtResource("26_bc04q")
 split_offsets = PackedInt32Array(320, 0, 320)
 split_offset = 320
@@ -1053,19 +1023,16 @@ custom_minimum_size = Vector2(320, 0)
 layout_mode = 2
 mouse_filter = 2
 theme = SubResource("Theme_4pher")
-theme_override_styles/panel = SubResource("StyleBoxFlat_5xv5o")
 script = ExtResource("50_colpnl")
 PanelId = "left_dock"
-Edge = 0
 
-[node name="DockRegion" type="Control" parent="GUI/Splitter/Left"]
+[node name="DockRegion" type="Control" parent="GUI/Splitter/Left" unique_id=1813787493]
 layout_mode = 2
-mouse_filter = 0
 size_flags_vertical = 3
 script = ExtResource("50_dckrgn")
 RegionId = "left"
 
-[node name="Single" type="VBoxContainer" parent="GUI/Splitter/Left/DockRegion"]
+[node name="Single" type="VBoxContainer" parent="GUI/Splitter/Left/DockRegion" unique_id=954851909]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1076,26 +1043,28 @@ size_flags_vertical = 3
 script = ExtResource("50_dckhst")
 HostId = "left_single"
 
-[node name="Bar" type="HBoxContainer" parent="GUI/Splitter/Left/DockRegion/Single"]
+[node name="Bar" type="HBoxContainer" parent="GUI/Splitter/Left/DockRegion/Single" unique_id=1977086600]
 custom_minimum_size = Vector2(0, 26)
 layout_mode = 2
 
-[node name="TabBar" type="TabBar" parent="GUI/Splitter/Left/DockRegion/Single/Bar"]
+[node name="TabBar" type="TabBar" parent="GUI/Splitter/Left/DockRegion/Single/Bar" unique_id=28790340]
 layout_mode = 2
 size_flags_horizontal = 3
 script = ExtResource("50_dcktab")
 
-[node name="Body" type="PanelContainer" parent="GUI/Splitter/Left/DockRegion/Single"]
+[node name="Body" type="PanelContainer" parent="GUI/Splitter/Left/DockRegion/Single" unique_id=295335050]
 layout_mode = 2
 size_flags_vertical = 3
 
 [node name="Toolbox" parent="GUI/Splitter/Left/DockRegion/Single/Body" unique_id=1950152327 instance=ExtResource("26_dfqoe")]
 layout_mode = 2
+theme = SubResource("Theme_j3mx3")
 
 [node name="FileBrowser" parent="GUI/Splitter/Left/DockRegion/Single/Body" unique_id=1200544874 instance=ExtResource("27_4n5gq")]
 layout_mode = 2
+theme = SubResource("Theme_j3mx3")
 
-[node name="Split" type="VSplitContainer" parent="GUI/Splitter/Left/DockRegion"]
+[node name="Split" type="VSplitContainer" parent="GUI/Splitter/Left/DockRegion" unique_id=604820099]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -1105,45 +1074,44 @@ grow_horizontal = 2
 grow_vertical = 2
 size_flags_vertical = 3
 theme_override_constants/separation = 2
-split_offset = 0
 
-[node name="Primary" type="VBoxContainer" parent="GUI/Splitter/Left/DockRegion/Split"]
+[node name="Primary" type="VBoxContainer" parent="GUI/Splitter/Left/DockRegion/Split" unique_id=1507264132]
 custom_minimum_size = Vector2(0, 80)
 layout_mode = 2
 size_flags_vertical = 3
 script = ExtResource("50_dckhst")
 HostId = "left_top"
 
-[node name="Bar" type="HBoxContainer" parent="GUI/Splitter/Left/DockRegion/Split/Primary"]
+[node name="Bar" type="HBoxContainer" parent="GUI/Splitter/Left/DockRegion/Split/Primary" unique_id=520909668]
 custom_minimum_size = Vector2(0, 26)
 layout_mode = 2
 
-[node name="TabBar" type="TabBar" parent="GUI/Splitter/Left/DockRegion/Split/Primary/Bar"]
+[node name="TabBar" type="TabBar" parent="GUI/Splitter/Left/DockRegion/Split/Primary/Bar" unique_id=56372412]
 layout_mode = 2
 size_flags_horizontal = 3
 script = ExtResource("50_dcktab")
 
-[node name="Body" type="PanelContainer" parent="GUI/Splitter/Left/DockRegion/Split/Primary"]
+[node name="Body" type="PanelContainer" parent="GUI/Splitter/Left/DockRegion/Split/Primary" unique_id=1436865749]
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="Secondary" type="VBoxContainer" parent="GUI/Splitter/Left/DockRegion/Split"]
+[node name="Secondary" type="VBoxContainer" parent="GUI/Splitter/Left/DockRegion/Split" unique_id=934544403]
 custom_minimum_size = Vector2(0, 80)
 layout_mode = 2
 size_flags_vertical = 3
 script = ExtResource("50_dckhst")
 HostId = "left_bottom"
 
-[node name="Bar" type="HBoxContainer" parent="GUI/Splitter/Left/DockRegion/Split/Secondary"]
+[node name="Bar" type="HBoxContainer" parent="GUI/Splitter/Left/DockRegion/Split/Secondary" unique_id=515302819]
 custom_minimum_size = Vector2(0, 26)
 layout_mode = 2
 
-[node name="TabBar" type="TabBar" parent="GUI/Splitter/Left/DockRegion/Split/Secondary/Bar"]
+[node name="TabBar" type="TabBar" parent="GUI/Splitter/Left/DockRegion/Split/Secondary/Bar" unique_id=930021858]
 layout_mode = 2
 size_flags_horizontal = 3
 script = ExtResource("50_dcktab")
 
-[node name="Body" type="PanelContainer" parent="GUI/Splitter/Left/DockRegion/Split/Secondary"]
+[node name="Body" type="PanelContainer" parent="GUI/Splitter/Left/DockRegion/Split/Secondary" unique_id=681562456]
 layout_mode = 2
 size_flags_vertical = 3
 
@@ -1151,7 +1119,7 @@ size_flags_vertical = 3
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-theme_override_constants/separation = 0
+theme_override_constants/separation = 4
 theme_override_icons/touch_dragger = SubResource("PlaceholderTexture2D_0tvsp")
 theme_override_icons/grabber = SubResource("PlaceholderTexture2D_0tvsp")
 split_offsets = PackedInt32Array(30)
@@ -1223,12 +1191,13 @@ expand_icon = true
 [node name="Container" type="PanelContainer" parent="GUI/Splitter/Center/Tabs" unique_id=1955047821]
 layout_mode = 2
 size_flags_vertical = 3
+theme = SubResource("Theme_j3mx3")
 
 [node name="BottomTabs" type="PanelContainer" parent="GUI/Splitter/Center" unique_id=198117763]
 layout_mode = 2
 mouse_filter = 2
 theme = SubResource("Theme_0tvsp")
-theme_override_styles/panel = SubResource("StyleBoxFlat_ubkni")
+theme_override_styles/panel = SubResource("StyleBoxEmpty_5ay1h")
 script = ExtResource("50_colpnl")
 PanelId = "bottom_dock"
 Edge = 1
@@ -1236,6 +1205,7 @@ Edge = 1
 [node name="Tabs" type="TabContainer" parent="GUI/Splitter/Center/BottomTabs" unique_id=1589727556]
 layout_mode = 2
 size_flags_vertical = 3
+theme = SubResource("Theme_j3mx3")
 current_tab = 0
 tabs_position = 1
 deselect_enabled = true
@@ -1243,6 +1213,7 @@ deselect_enabled = true
 [node name="Console" type="MarginContainer" parent="GUI/Splitter/Center/BottomTabs/Tabs" unique_id=259802220 node_paths=PackedStringArray("_richLabel", "_searchEdit", "_clearBtn", "_filterBtn")]
 custom_minimum_size = Vector2(0, 220)
 layout_mode = 2
+theme = SubResource("Theme_j3mx3")
 theme_override_constants/margin_left = 8
 theme_override_constants/margin_top = 8
 theme_override_constants/margin_right = 8
@@ -1289,6 +1260,7 @@ icon = ExtResource("29_4fw2t")
 [node name="LineEdit" type="LineEdit" parent="GUI/Splitter/Center/BottomTabs/Tabs/Console/VBoxContainer/SearchBar" unique_id=767147599]
 layout_mode = 2
 size_flags_horizontal = 3
+theme_override_styles/normal = SubResource("StyleBoxFlat_5ay1h")
 placeholder_text = "Search..."
 
 [node name="ClearBtn" type="Button" parent="GUI/Splitter/Center/BottomTabs/Tabs/Console/VBoxContainer/SearchBar" unique_id=276167707]
@@ -1305,19 +1277,17 @@ custom_minimum_size = Vector2(320, 0)
 layout_mode = 2
 mouse_filter = 2
 theme = SubResource("Theme_4pher")
-theme_override_styles/panel = SubResource("StyleBoxFlat_5xv5o")
 script = ExtResource("50_colpnl")
 PanelId = "right_dock"
 Edge = 1
 
-[node name="DockRegion" type="Control" parent="GUI/Splitter/Right"]
+[node name="DockRegion" type="Control" parent="GUI/Splitter/Right" unique_id=341366601]
 layout_mode = 2
-mouse_filter = 0
 size_flags_vertical = 3
 script = ExtResource("50_dckrgn")
 RegionId = "right"
 
-[node name="Single" type="VBoxContainer" parent="GUI/Splitter/Right/DockRegion"]
+[node name="Single" type="VBoxContainer" parent="GUI/Splitter/Right/DockRegion" unique_id=1776700555]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -1328,26 +1298,28 @@ size_flags_vertical = 3
 script = ExtResource("50_dckhst")
 HostId = "right_single"
 
-[node name="Bar" type="HBoxContainer" parent="GUI/Splitter/Right/DockRegion/Single"]
+[node name="Bar" type="HBoxContainer" parent="GUI/Splitter/Right/DockRegion/Single" unique_id=1273725899]
 custom_minimum_size = Vector2(0, 26)
 layout_mode = 2
 
-[node name="TabBar" type="TabBar" parent="GUI/Splitter/Right/DockRegion/Single/Bar"]
+[node name="TabBar" type="TabBar" parent="GUI/Splitter/Right/DockRegion/Single/Bar" unique_id=1634215284]
 layout_mode = 2
 size_flags_horizontal = 3
 script = ExtResource("50_dcktab")
 
-[node name="Body" type="PanelContainer" parent="GUI/Splitter/Right/DockRegion/Single"]
+[node name="Body" type="PanelContainer" parent="GUI/Splitter/Right/DockRegion/Single" unique_id=1239269855]
 layout_mode = 2
 size_flags_vertical = 3
 
 [node name="Explorer" parent="GUI/Splitter/Right/DockRegion/Single/Body" unique_id=63511104 instance=ExtResource("32_4fw2t")]
 layout_mode = 2
+theme = SubResource("Theme_j3mx3")
 
 [node name="Properties" parent="GUI/Splitter/Right/DockRegion/Single/Body" unique_id=2034223215 instance=ExtResource("34_bc04q")]
 layout_mode = 2
+theme = SubResource("Theme_j3mx3")
 
-[node name="Split" type="VSplitContainer" parent="GUI/Splitter/Right/DockRegion"]
+[node name="Split" type="VSplitContainer" parent="GUI/Splitter/Right/DockRegion" unique_id=1455479242]
 visible = false
 layout_mode = 1
 anchors_preset = 15
@@ -1357,49 +1329,48 @@ grow_horizontal = 2
 grow_vertical = 2
 size_flags_vertical = 3
 theme_override_constants/separation = 2
-split_offset = 0
 
-[node name="Primary" type="VBoxContainer" parent="GUI/Splitter/Right/DockRegion/Split"]
+[node name="Primary" type="VBoxContainer" parent="GUI/Splitter/Right/DockRegion/Split" unique_id=297998769]
 custom_minimum_size = Vector2(0, 80)
 layout_mode = 2
 size_flags_vertical = 3
 script = ExtResource("50_dckhst")
 HostId = "right_top"
 
-[node name="Bar" type="HBoxContainer" parent="GUI/Splitter/Right/DockRegion/Split/Primary"]
+[node name="Bar" type="HBoxContainer" parent="GUI/Splitter/Right/DockRegion/Split/Primary" unique_id=1894686500]
 custom_minimum_size = Vector2(0, 26)
 layout_mode = 2
 
-[node name="TabBar" type="TabBar" parent="GUI/Splitter/Right/DockRegion/Split/Primary/Bar"]
+[node name="TabBar" type="TabBar" parent="GUI/Splitter/Right/DockRegion/Split/Primary/Bar" unique_id=1901973502]
 layout_mode = 2
 size_flags_horizontal = 3
 script = ExtResource("50_dcktab")
 
-[node name="Body" type="PanelContainer" parent="GUI/Splitter/Right/DockRegion/Split/Primary"]
+[node name="Body" type="PanelContainer" parent="GUI/Splitter/Right/DockRegion/Split/Primary" unique_id=1597117586]
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="Secondary" type="VBoxContainer" parent="GUI/Splitter/Right/DockRegion/Split"]
+[node name="Secondary" type="VBoxContainer" parent="GUI/Splitter/Right/DockRegion/Split" unique_id=1305452073]
 custom_minimum_size = Vector2(0, 80)
 layout_mode = 2
 size_flags_vertical = 3
 script = ExtResource("50_dckhst")
 HostId = "right_bottom"
 
-[node name="Bar" type="HBoxContainer" parent="GUI/Splitter/Right/DockRegion/Split/Secondary"]
+[node name="Bar" type="HBoxContainer" parent="GUI/Splitter/Right/DockRegion/Split/Secondary" unique_id=1091991715]
 custom_minimum_size = Vector2(0, 26)
 layout_mode = 2
 
-[node name="TabBar" type="TabBar" parent="GUI/Splitter/Right/DockRegion/Split/Secondary/Bar"]
+[node name="TabBar" type="TabBar" parent="GUI/Splitter/Right/DockRegion/Split/Secondary/Bar" unique_id=1107833351]
 layout_mode = 2
 size_flags_horizontal = 3
 script = ExtResource("50_dcktab")
 
-[node name="Body" type="PanelContainer" parent="GUI/Splitter/Right/DockRegion/Split/Secondary"]
+[node name="Body" type="PanelContainer" parent="GUI/Splitter/Right/DockRegion/Split/Secondary" unique_id=302852132]
 layout_mode = 2
 size_flags_vertical = 3
 
-[node name="DockDragSurface" type="Control" parent="GUI"]
+[node name="DockDragSurface" type="Control" parent="GUI" unique_id=59906269]
 z_index = 100
 layout_mode = 1
 anchors_preset = 15
@@ -1409,7 +1380,6 @@ grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
 script = ExtResource("50_dckprv")
-
 
 [node name="Footer" type="PanelContainer" parent="GUI" unique_id=1811719814 node_paths=PackedStringArray("_titleLabel", "_versionLabel")]
 layout_mode = 1
@@ -1469,15 +1439,15 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 
-[node name="StartupSplash" parent="GUI" unique_id=286100395 instance=ExtResource("30_8cbqn")]
+[node name="StartupSplash" parent="GUI" unique_id=780361134 instance=ExtResource("30_8cbqn")]
 visible = false
 layout_mode = 1
 
-[node name="NewProjectWizard" parent="GUI" unique_id=1108519335 instance=ExtResource("31_87ukk")]
+[node name="NewProjectWizard" parent="GUI" unique_id=1397527189 instance=ExtResource("31_87ukk")]
 visible = false
 layout_mode = 1
 
-[node name="IntroductionWizard" parent="GUI" unique_id=1495403496 instance=ExtResource("39_dfqoe")]
+[node name="IntroductionWizard" parent="GUI" unique_id=1078950018 instance=ExtResource("39_dfqoe")]
 layout_mode = 1
 
 [node name="LoadOverlay" parent="." unique_id=777211887 instance=ExtResource("25_b5k6b")]
