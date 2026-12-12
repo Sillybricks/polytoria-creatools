@@ -5,17 +5,7 @@
 [ext_resource type="Texture2D" uid="uid://c60spvojllrt4" path="res://assets/textures/ui-icons/chevron-left.svg" id="3_n2m24"]
 [ext_resource type="Texture2D" uid="uid://yd5kv6j4l3hp" path="res://assets/textures/ui-icons/chevron-right.svg" id="4_q1vt0"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1r5bi"]
-content_margin_left = 6.0
-content_margin_top = 6.0
-content_margin_right = 6.0
-content_margin_bottom = 6.0
-bg_color = Color(0.14902, 0.14902, 0.14902, 1)
-draw_center = false
-
-[sub_resource type="Theme" id="Theme_qt6xe"]
-resource_name = "ToolboxTheme"
-PanelContainer/styles/panel = SubResource("StyleBoxFlat_1r5bi")
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1quqe"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_akuy4"]
 content_margin_left = 10.0
@@ -50,7 +40,7 @@ theme_override_constants/separation = 0
 layout_mode = 2
 size_flags_vertical = 3
 mouse_filter = 2
-theme = SubResource("Theme_qt6xe")
+theme_override_styles/panel = SubResource("StyleBoxEmpty_1quqe")
 script = ExtResource("1_akuy4")
 _typeOption = NodePath("Container/Options/Type")
 _filterOption = NodePath("Container/Options/Filter")

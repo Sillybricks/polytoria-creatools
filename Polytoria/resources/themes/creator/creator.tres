@@ -126,7 +126,7 @@ corner_radius_top_left = 6
 corner_radius_top_right = 6
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oeey1"]
-bg_color = Color(0.129412, 0.588235, 0.952941, 1)
+bg_color = Color(1, 0.34901962, 0.31764707, 1)
 corner_radius_top_left = 6
 corner_radius_top_right = 6
 corner_radius_bottom_right = 6
@@ -137,14 +137,14 @@ content_margin_left = 6.0
 content_margin_top = 6.0
 content_margin_right = 6.0
 content_margin_bottom = 6.0
-bg_color = Color(0.211765, 0.211765, 0.211765, 1)
-corner_radius_top_left = 6
-corner_radius_top_right = 6
-corner_radius_bottom_right = 6
-corner_radius_bottom_left = 6
+bg_color = Color(0, 0, 0, 0.78431374)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
 
 [sub_resource type="StyleBoxLine" id="StyleBoxLine_1r5bi"]
-color = Color(0.14902, 0.14902, 0.14902, 1)
+color = Color(0, 0, 0, 0.2509804)
 grow_begin = -4.0
 grow_end = -4.0
 thickness = 2

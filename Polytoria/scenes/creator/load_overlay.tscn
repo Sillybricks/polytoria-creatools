@@ -3,11 +3,11 @@
 [ext_resource type="Script" uid="uid://k116yf3eiwrf" path="res://scripts/creator/ui/LoadOverlay.cs" id="1_4enpk"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x2wx7"]
-bg_color = Color(0.099985994, 0.099985994, 0.099985994, 1)
-corner_radius_top_left = 8
-corner_radius_top_right = 8
-corner_radius_bottom_right = 8
-corner_radius_bottom_left = 8
+bg_color = Color(0.27243492, 0.09406678, 0.107531644, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
 shadow_color = Color(0, 0, 0, 0.105882354)
 shadow_size = 6
 shadow_offset = Vector2(0, 3)
@@ -30,6 +30,20 @@ corner_radius_bottom_left = 4
 ProgressBar/styles/background = SubResource("StyleBoxFlat_1i2dm")
 ProgressBar/styles/fill = SubResource("StyleBoxFlat_4enpk")
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uuln2"]
+bg_color = Color(0.019607844, 0.019607844, 0.019607844, 0.2509804)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mapjl"]
+bg_color = Color(0.9343652, 0.3633301, 0.3275017, 1)
+corner_radius_top_left = 4
+corner_radius_top_right = 4
+corner_radius_bottom_right = 4
+corner_radius_bottom_left = 4
+
 [node name="LoadOverlay" type="Panel" unique_id=596595339 node_paths=PackedStringArray("_titleLabel", "_statusLabel", "_progressBar")]
 anchors_preset = 8
 anchor_left = 0.5
@@ -37,9 +51,9 @@ anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
 offset_left = -200.0
-offset_top = -60.0
+offset_top = -50.0
 offset_right = 200.0
-offset_bottom = 60.0
+offset_bottom = 50.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_x2wx7")
@@ -63,7 +77,6 @@ theme_override_constants/margin_bottom = 12
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1627541567]
 layout_mode = 2
-theme_override_constants/separation = 8
 alignment = 1
 
 [node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1833451830]
@@ -74,15 +87,16 @@ theme_override_constants/separation = 0
 layout_mode = 2
 theme_override_font_sizes/font_size = 16
 text = "Hi"
-horizontal_alignment = 1
 
 [node name="SubTitle" type="Label" parent="MarginContainer/VBoxContainer/VBoxContainer" unique_id=934125916]
 layout_mode = 2
 theme_override_font_sizes/font_size = 14
 text = "Hi"
-horizontal_alignment = 1
 clip_text = true
 text_overrun_behavior = 3
 
 [node name="ProgressBar" type="ProgressBar" parent="MarginContainer/VBoxContainer" unique_id=218615087]
 layout_mode = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_uuln2")
+theme_override_styles/fill = SubResource("StyleBoxFlat_mapjl")
+value = 50.0
