@@ -10,10 +10,19 @@ corner_radius_bottom_left = 16
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ui57e"]
 bg_color = Color(0, 0, 0, 0.2509804)
 
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_fgal4"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fgal4"]
+bg_color = Color(0, 0, 0, 0.2509804)
+expand_margin_left = 4.0
+expand_margin_right = 4.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u04er"]
+bg_color = Color(0, 0, 0, 0.2509804)
+expand_margin_left = 4.0
+expand_margin_right = 4.0
 
 [resource]
 resource_name = "PanelBody"
 PanelContainer/styles/panel = SubResource("StyleBoxFlat_2ib2a")
 TabContainer/styles/panel = SubResource("StyleBoxFlat_ui57e")
-TabContainer/styles/tab_selected = SubResource("StyleBoxEmpty_fgal4")
+TabContainer/styles/tab_selected = SubResource("StyleBoxFlat_fgal4")
+TabContainer/styles/tab_unselected = SubResource("StyleBoxFlat_u04er")

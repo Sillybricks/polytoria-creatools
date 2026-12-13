@@ -15,7 +15,7 @@
 [ext_resource type="Script" uid="uid://c4g1dpfwjvae5" path="res://scripts/creator/ui/ribbon/RibbonToolButton.cs" id="8_c8w7j"]
 [ext_resource type="Texture2D" uid="uid://4n14p76bkw70" path="res://assets/textures/ui-icons/camera.svg" id="8_q8usk"]
 [ext_resource type="Texture2D" uid="uid://bsg2b8blnr0ny" path="res://assets/textures/creator/ribbon/rotate.svg" id="9_it5bq"]
-[ext_resource type="Theme" uid="uid://y64oynrvcrlw" path="res://resources/themes/creator/ribbon_bar.tres" id="10_2ib2a"]
+[ext_resource type="Theme" uid="uid://y64oynrvcrlw" path="res://resources/themes/creator/top_area.tres" id="10_2ib2a"]
 [ext_resource type="Texture2D" uid="uid://bhcmiy3o6eest" path="res://assets/textures/creator/ribbon/scale.svg" id="10_c8w7j"]
 [ext_resource type="Script" uid="uid://dvr4of2s1oioc" path="res://scripts/creator/ui/SnappingMenu.cs" id="13_0tvsp"]
 [ext_resource type="Texture2D" uid="uid://cxegnipp80454" path="res://assets/textures/creator/ribbon/paint.svg" id="15_8cbqn"]
@@ -44,6 +44,7 @@
 [ext_resource type="PackedScene" uid="uid://dccewf7osrg82" path="res://scenes/creator/popups/search/search.tscn" id="38_ce354"]
 [ext_resource type="PackedScene" uid="uid://dauvdi8d2yqpy" path="res://scenes/creator/wizard/introduction_wizard.tscn" id="39_dfqoe"]
 [ext_resource type="PackedScene" uid="uid://b7voaj38vy8xd" path="res://scenes/creator/docks/bottombar/console_filters.tscn" id="40_console_filters"]
+[ext_resource type="Theme" uid="uid://o6iwtf50k1yu" path="res://resources/themes/creator/bottm_area.tres" id="44_ll2un"]
 [ext_resource type="Script" uid="uid://dic2cpi34g1ea" path="res://scripts/creator/ui/layout/CollapsiblePanel.cs" id="50_colpnl"]
 [ext_resource type="Script" uid="uid://bmm123qhsgtu3" path="res://scripts/creator/ui/docking/DockHost.cs" id="50_dckhst"]
 [ext_resource type="Script" uid="uid://bqxjr61u8nvtd" path="res://scripts/creator/ui/docking/DockDragSurface.cs" id="50_dckprv"]
@@ -51,118 +52,26 @@
 [ext_resource type="Script" uid="uid://c0j16x8ade372" path="res://scripts/creator/ui/docking/DockTabBar.cs" id="50_dcktab"]
 [ext_resource type="Script" uid="uid://b77xyxbluuo61" path="res://scripts/creator/ui/Splitter.cs" id="50_splitr"]
 
-[sub_resource type="Gradient" id="Gradient_2ib2a"]
-interpolation_color_space = 1
-colors = PackedColorArray(0.17036211, 0.36090666, 0.19667944, 1, 0.47283852, 0.12498356, 0.1514591, 1)
+[sub_resource type="Gradient" id="Gradient_2v6fp"]
+colors = PackedColorArray(0.49019608, 0.1882353, 0.6313726, 1, 0.491463, 0.26863882, 0.48991024, 1)
 
 [sub_resource type="GradientTexture2D" id="GradientTexture2D_030fu"]
-gradient = SubResource("Gradient_2ib2a")
+gradient = SubResource("Gradient_2v6fp")
 fill_from = Vector2(0, 1)
 fill_to = Vector2(0, 0)
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_am5we"]
 texture = SubResource("GradientTexture2D_030fu")
 
-[sub_resource type="FontVariation" id="FontVariation_khfyn"]
-variation_opentype = {
-2003265652: 700
-}
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_yfi7h"]
-content_margin_left = 8.0
-content_margin_top = 4.0
-content_margin_right = 8.0
-content_margin_bottom = 4.0
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ohlc5"]
-content_margin_left = 8.0
-content_margin_top = 4.0
-content_margin_right = 8.0
-content_margin_bottom = 4.0
-bg_color = Color(0.211765, 0.211765, 0.211765, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yfi7h"]
-bg_color = Color(0.078431375, 0.078431375, 0.078431375, 0.2509804)
-
-[sub_resource type="Theme" id="Theme_yfi7h"]
-resource_name = "MenuTheme"
-MenuButton/colors/font_color = Color(1, 1, 1, 1)
-MenuButton/colors/font_disabled_color = Color(0.44136548, 0.4413655, 0.4413655, 1)
-MenuButton/colors/font_focus_color = Color(0.8, 0.8, 0.8, 1)
-MenuButton/colors/font_hover_color = Color(0.8, 0.8, 0.8, 1)
-MenuButton/colors/font_hover_pressed_color = Color(0.8, 0.8, 0.8, 1)
-MenuButton/colors/font_pressed_color = Color(0.8, 0.8, 0.8, 1)
-MenuButton/font_sizes/font_size = 14
-MenuButton/fonts/font = SubResource("FontVariation_khfyn")
-MenuButton/styles/disabled = SubResource("StyleBoxEmpty_yfi7h")
-MenuButton/styles/hover = SubResource("StyleBoxEmpty_yfi7h")
-MenuButton/styles/normal = SubResource("StyleBoxEmpty_yfi7h")
-MenuButton/styles/pressed = SubResource("StyleBoxFlat_ohlc5")
-PanelContainer/styles/panel = SubResource("StyleBoxFlat_yfi7h")
-PopupMenu/constants/icon_max_width = 16
-PopupMenu/constants/item_end_padding = 28
-PopupMenu/constants/item_start_padding = 28
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jsop6"]
+bg_color = Color(0, 0, 0, 0.2509804)
+border_width_bottom = 2
+border_color = Color(0, 0, 0, 0.5019608)
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_v5oku"]
 content_margin_left = 12.0
 content_margin_top = 0.0
 content_margin_right = 12.0
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_87ukk"]
-content_margin_left = 4.0
-content_margin_top = 4.0
-content_margin_right = 4.0
-content_margin_bottom = 4.0
-bg_color = Color(0.225, 0.225, 0.225, 0.6)
-corner_radius_top_left = 3
-corner_radius_top_right = 3
-corner_radius_bottom_right = 3
-corner_radius_bottom_left = 3
-corner_detail = 5
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1xu8h"]
-content_margin_left = 4.0
-content_margin_top = 4.0
-content_margin_right = 4.0
-content_margin_bottom = 4.0
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qmplr"]
-bg_color = Color(0.129412, 0.588235, 0.952941, 1)
-corner_radius_top_left = 4
-corner_radius_top_right = 4
-corner_radius_bottom_right = 4
-corner_radius_bottom_left = 4
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1juwm"]
-bg_color = Color(0.211765, 0.211765, 0.211765, 1)
-corner_radius_top_left = 6
-corner_radius_top_right = 6
-corner_radius_bottom_right = 6
-corner_radius_bottom_left = 6
-
-[sub_resource type="Theme" id="Theme_v5oku"]
-Button/colors/font_color = Color(0.8, 0.8, 0.8, 1)
-Button/colors/font_focus_color = Color(0.8, 0.8, 0.8, 1)
-Button/colors/font_hover_color = Color(0.8, 0.8, 0.8, 1)
-Button/colors/font_hover_pressed_color = Color(0.8, 0.8, 0.8, 1)
-Button/colors/font_pressed_color = Color(0.8, 0.8, 0.8, 1)
-Button/font_sizes/font_size = 12
-Button/styles/hover = SubResource("StyleBoxFlat_87ukk")
-Button/styles/normal = SubResource("StyleBoxEmpty_1xu8h")
-OptionButton/colors/font_color = Color(0.8, 0.8, 0.8, 1)
-OptionButton/colors/font_focus_color = Color(0.8, 0.8, 0.8, 1)
-OptionButton/colors/font_hover_color = Color(1, 1, 1, 1)
-OptionButton/colors/font_hover_pressed_color = Color(1, 1, 1, 1)
-OptionButton/colors/font_pressed_color = Color(1, 1, 1, 1)
-OptionButton/font_sizes/font_size = 12
-OptionButton/styles/hover = SubResource("StyleBoxFlat_87ukk")
-OptionButton/styles/normal = SubResource("StyleBoxEmpty_1xu8h")
-OptionButton/styles/pressed = SubResource("StyleBoxFlat_87ukk")
-PopupMenu/colors/font_color = Color(0.8, 0.8, 0.8, 1)
-PopupMenu/colors/font_hover_color = Color(1, 1, 1, 1)
-PopupMenu/font_sizes/font_size = 12
-PopupMenu/styles/hover = SubResource("StyleBoxFlat_qmplr")
-PopupMenu/styles/panel = SubResource("StyleBoxFlat_1juwm")
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c7ht3"]
 bg_color = Color(0.039215688, 0.039215688, 0.039215688, 0.2509804)
@@ -188,6 +97,13 @@ corner_radius_bottom_right = 6
 corner_radius_bottom_left = 6
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_qdfx8"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1juwm"]
+bg_color = Color(0.211765, 0.211765, 0.211765, 1)
+corner_radius_top_left = 6
+corner_radius_top_right = 6
+corner_radius_bottom_right = 6
+corner_radius_bottom_left = 6
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_blgnk"]
 bg_color = Color(0, 0, 0, 0.2509804)
@@ -216,104 +132,6 @@ ItemList/styles/hovered_selected_focus = SubResource("StyleBoxFlat_blgnk")
 ItemList/styles/panel = SubResource("StyleBoxFlat_2f6vt")
 ItemList/styles/selected = SubResource("StyleBoxFlat_blgnk")
 ItemList/styles/selected_focus = SubResource("StyleBoxFlat_blgnk")
-
-[sub_resource type="StyleBoxLine" id="StyleBoxLine_obxwt"]
-color = Color(0, 0, 0, 0)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ll2un"]
-content_margin_left = 4.0
-content_margin_top = 0.0
-content_margin_right = 4.0
-content_margin_bottom = 0.0
-bg_color = Color(0.2509804, 0.2509804, 0.2509804, 0.2509804)
-border_width_bottom = 2
-border_color = Color(0, 0, 0, 0.2509804)
-corner_radius_top_left = 10
-corner_radius_top_right = 10
-corner_radius_bottom_right = 10
-corner_radius_bottom_left = 10
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_j3mx3"]
-content_margin_left = 4.0
-content_margin_top = 0.0
-content_margin_right = 4.0
-content_margin_bottom = 0.0
-bg_color = Color(0, 0, 0, 0.1254902)
-corner_radius_top_left = 10
-corner_radius_top_right = 10
-corner_radius_bottom_right = 10
-corner_radius_bottom_left = 10
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5xx7o"]
-content_margin_left = 4.0
-content_margin_top = 0.0
-content_margin_right = 4.0
-content_margin_bottom = 0.0
-bg_color = Color(0.2509804, 0.2509804, 0.2509804, 0.2509804)
-border_width_bottom = 2
-border_color = Color(0, 0, 0, 0.2509804)
-corner_radius_top_left = 10
-corner_radius_top_right = 10
-corner_radius_bottom_right = 10
-corner_radius_bottom_left = 10
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yxoqv"]
-content_margin_left = 4.0
-content_margin_top = 0.0
-content_margin_right = 4.0
-content_margin_bottom = 0.0
-bg_color = Color(0, 0, 0, 0.2509804)
-border_width_bottom = 2
-border_color = Color(1, 0.34901962, 0.31764707, 1)
-corner_radius_top_left = 10
-corner_radius_top_right = 10
-corner_radius_bottom_right = 10
-corner_radius_bottom_left = 10
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tgxt6"]
-content_margin_left = 4.0
-content_margin_top = 0.0
-content_margin_right = 4.0
-content_margin_bottom = 0.0
-bg_color = Color(1, 1, 1, 0.1254902)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7lhdi"]
-content_margin_left = 4.0
-content_margin_top = 0.0
-content_margin_right = 4.0
-content_margin_bottom = 0.0
-bg_color = Color(0, 0, 0, 0.1254902)
-border_width_bottom = 2
-border_color = Color(1, 1, 1, 1)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7bp00"]
-content_margin_left = 4.0
-content_margin_top = 0.0
-content_margin_right = 4.0
-content_margin_bottom = 0.0
-bg_color = Color(0, 0, 0, 0.1254902)
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ui57e"]
-bg_color = Color(0.43189153, 0.07794655, 0.045736983, 1)
-draw_center = false
-
-[sub_resource type="Theme" id="Theme_4pher"]
-resource_name = "SideTheme"
-PanelContainer/styles/panel = SubResource("StyleBoxLine_obxwt")
-TabBar/styles/button_highlight = SubResource("StyleBoxFlat_ll2un")
-TabBar/styles/button_pressed = SubResource("StyleBoxFlat_ll2un")
-TabBar/styles/tab_disabled = SubResource("StyleBoxFlat_j3mx3")
-TabBar/styles/tab_focus = SubResource("StyleBoxFlat_ll2un")
-TabBar/styles/tab_hovered = SubResource("StyleBoxFlat_5xx7o")
-TabBar/styles/tab_selected = SubResource("StyleBoxFlat_yxoqv")
-TabBar/styles/tab_unselected = SubResource("StyleBoxFlat_j3mx3")
-TabContainer/styles/tab_hovered = SubResource("StyleBoxFlat_tgxt6")
-TabContainer/styles/tab_selected = SubResource("StyleBoxFlat_7lhdi")
-TabContainer/styles/tab_unselected = SubResource("StyleBoxFlat_7bp00")
-TabContainer/styles/tabbar_background = SubResource("StyleBoxFlat_ui57e")
-VBoxContainer/constants/separation = 5
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_2ib2a"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2ib2a"]
 bg_color = Color(0, 0, 0, 0.2509804)
@@ -345,86 +163,12 @@ TabContainer/styles/panel = SubResource("StyleBoxFlat_obxwt")
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wlglv"]
 bg_color = Color(0, 0, 0, 1)
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0tvsp"]
-bg_color = Color(0.14901961, 0.14901961, 0.14901961, 1)
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_4fw2t"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xdd36"]
-content_margin_left = 12.0
-content_margin_top = 0.0
-content_margin_right = 12.0
-content_margin_bottom = 0.0
-bg_color = Color(0.24, 0.24, 0.24, 1)
-corner_radius_top_left = 6
-corner_radius_top_right = 6
-corner_radius_bottom_right = 6
-corner_radius_bottom_left = 6
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_je108"]
-content_margin_left = 12.0
-content_margin_top = 0.0
-content_margin_right = 12.0
-content_margin_bottom = 0.0
-bg_color = Color(0.14901961, 0.14901961, 0.14901961, 1)
-corner_radius_top_left = 6
-corner_radius_top_right = 6
-corner_radius_bottom_right = 6
-corner_radius_bottom_left = 6
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_i1txp"]
-content_margin_left = 12.0
-content_margin_top = 0.0
-content_margin_right = 12.0
-content_margin_bottom = 0.0
-bg_color = Color(0.12156863, 0.12156863, 0.12156863, 1)
-draw_center = false
-corner_radius_top_left = 8
-corner_radius_top_right = 8
-corner_radius_bottom_right = 8
-corner_radius_bottom_left = 8
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_xdd36"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a5t6e"]
 content_margin_left = 4.0
-content_margin_top = 4.0
 content_margin_right = 4.0
-content_margin_bottom = 4.0
-
-[sub_resource type="Theme" id="Theme_0tvsp"]
-TabContainer/constants/tab_separation = 4
-TabContainer/styles/panel = SubResource("StyleBoxFlat_0tvsp")
-TabContainer/styles/tab_focus = SubResource("StyleBoxEmpty_4fw2t")
-TabContainer/styles/tab_hovered = SubResource("StyleBoxFlat_xdd36")
-TabContainer/styles/tab_selected = SubResource("StyleBoxFlat_je108")
-TabContainer/styles/tab_unselected = SubResource("StyleBoxFlat_i1txp")
-TabContainer/styles/tabbar_background = SubResource("StyleBoxEmpty_xdd36")
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5ay1h"]
+draw_center = false
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_ll2un"]
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5ay1h"]
-content_margin_left = 8.0
-content_margin_top = 4.0
-content_margin_right = 8.0
-content_margin_bottom = 4.0
-bg_color = Color(0.08627451, 0.08627451, 0.08627451, 0.2509804)
-corner_radius_top_left = 6
-corner_radius_top_right = 6
-corner_radius_bottom_right = 6
-corner_radius_bottom_left = 6
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_y8rg4"]
-resource_name = "FooterTheme"
-content_margin_left = 5.0
-content_margin_top = 3.0
-content_margin_right = 5.0
-content_margin_bottom = 3.0
-bg_color = Color(0.08627451, 0.08627451, 0.08627451, 0)
-
-[sub_resource type="Theme" id="Theme_4t7x2"]
-resource_name = "FooterTheme"
-PanelContainer/styles/panel = SubResource("StyleBoxFlat_y8rg4")
 
 [sub_resource type="ImageTexture" id="ImageTexture_40iam"]
 
@@ -517,7 +261,8 @@ anchors_preset = -1
 anchor_right = 1.0
 offset_bottom = 32.0
 mouse_filter = 2
-theme = SubResource("Theme_yfi7h")
+theme = ExtResource("10_2ib2a")
+theme_override_styles/panel = SubResource("StyleBoxFlat_jsop6")
 script = ExtResource("1_qdfx8")
 
 [node name="Layout" type="HBoxContainer" parent="GUI/Menu" unique_id=794089442]
@@ -562,7 +307,6 @@ alignment = 2
 
 [node name="PlayOptions" type="PanelContainer" parent="GUI/Menu/Layout/Margin/Layout" unique_id=1850775813 node_paths=PackedStringArray("_playBtn", "_playAtCamBtn", "_stopBtn", "_playerCountOption")]
 layout_mode = 2
-theme = SubResource("Theme_v5oku")
 theme_override_styles/panel = SubResource("StyleBoxFlat_c7ht3")
 script = ExtResource("5_c7ht3")
 _playBtn = NodePath("Layout/Play")
@@ -673,9 +417,7 @@ stretch_mode = 5
 layout_mode = 1
 anchors_preset = -1
 anchor_right = 1.0
-offset_left = 8.0
-offset_top = 40.0
-offset_right = -8.0
+offset_top = 38.0
 grow_horizontal = 2
 mouse_filter = 2
 theme = ExtResource("10_2ib2a")
@@ -685,7 +427,6 @@ _ribbonGroup = SubResource("ButtonGroup_v0rtd")
 [node name="Buttons" type="HBoxContainer" parent="GUI/Ribbon" unique_id=566578913]
 layout_mode = 2
 mouse_filter = 2
-theme_override_constants/separation = 8
 
 [node name="Select" type="Button" parent="GUI/Ribbon/Buttons" unique_id=2044440450]
 custom_minimum_size = Vector2(62, 0)
@@ -1048,6 +789,10 @@ custom_minimum_size = Vector2(0, 420)
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = -4.0
+offset_bottom = -4.0
 grow_horizontal = 2
 grow_vertical = 2
 theme = SubResource("Theme_byekl")
@@ -1098,10 +843,8 @@ layout_mode = 1
 anchors_preset = -1
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 8.0
-offset_top = 132.0
-offset_right = -8.0
-offset_bottom = -23.0
+offset_top = 130.0
+offset_bottom = -36.0
 grow_horizontal = 2
 grow_vertical = 2
 mouse_filter = 2
@@ -1115,8 +858,6 @@ script = ExtResource("50_splitr")
 custom_minimum_size = Vector2(320, 0)
 layout_mode = 2
 mouse_filter = 2
-theme = SubResource("Theme_4pher")
-theme_override_styles/panel = SubResource("StyleBoxEmpty_2ib2a")
 script = ExtResource("50_colpnl")
 PanelId = "left_dock"
 
@@ -1134,6 +875,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_vertical = 3
+theme_override_constants/separation = 6
 script = ExtResource("50_dckhst")
 HostId = "left_single"
 
@@ -1214,7 +956,6 @@ theme = SubResource("Theme_ll2un")
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
-theme = SubResource("Theme_4pher")
 theme_override_constants/separation = 4
 theme_override_icons/touch_dragger = SubResource("PlaceholderTexture2D_0tvsp")
 theme_override_icons/grabber = SubResource("PlaceholderTexture2D_0tvsp")
@@ -1247,7 +988,6 @@ offset_bottom = -1.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_horizontal = 3
-theme = SubResource("Theme_4pher")
 theme_override_constants/icon_max_width = 16
 clip_tabs = false
 tab_close_display_policy = 2
@@ -1294,8 +1034,6 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_wlglv")
 [node name="BottomTabs" type="PanelContainer" parent="GUI/Splitter/Center" unique_id=198117763]
 layout_mode = 2
 mouse_filter = 2
-theme = SubResource("Theme_0tvsp")
-theme_override_styles/panel = SubResource("StyleBoxEmpty_5ay1h")
 script = ExtResource("50_colpnl")
 PanelId = "bottom_dock"
 Edge = 1
@@ -1304,6 +1042,7 @@ Edge = 1
 layout_mode = 2
 size_flags_vertical = 3
 theme = ExtResource("34_2ib2a")
+theme_override_styles/tabbar_background = SubResource("StyleBoxFlat_a5t6e")
 current_tab = 0
 tabs_position = 1
 deselect_enabled = true
@@ -1359,7 +1098,6 @@ icon = ExtResource("29_4fw2t")
 [node name="LineEdit" type="LineEdit" parent="GUI/Splitter/Center/BottomTabs/Tabs/Console/VBoxContainer/SearchBar" unique_id=767147599]
 layout_mode = 2
 size_flags_horizontal = 3
-theme_override_styles/normal = SubResource("StyleBoxFlat_5ay1h")
 placeholder_text = "Search..."
 
 [node name="ClearBtn" type="Button" parent="GUI/Splitter/Center/BottomTabs/Tabs/Console/VBoxContainer/SearchBar" unique_id=276167707]
@@ -1375,7 +1113,6 @@ visible = false
 custom_minimum_size = Vector2(320, 0)
 layout_mode = 2
 mouse_filter = 2
-theme = SubResource("Theme_4pher")
 script = ExtResource("50_colpnl")
 PanelId = "right_dock"
 Edge = 1
@@ -1394,6 +1131,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 size_flags_vertical = 3
+theme_override_constants/separation = 6
 script = ExtResource("50_dckhst")
 HostId = "right_single"
 
@@ -1487,9 +1225,9 @@ anchors_preset = -1
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_top = -22.0
+offset_top = -32.0
 mouse_filter = 2
-theme = SubResource("Theme_4t7x2")
+theme = ExtResource("44_ll2un")
 script = ExtResource("26_xdd36")
 _titleLabel = NodePath("Labels/Status")
 _versionLabel = NodePath("Labels/Version")

@@ -9,7 +9,7 @@ content_margin_left = 16.0
 content_margin_top = 16.0
 content_margin_right = 16.0
 content_margin_bottom = 16.0
-bg_color = Color(0.08627451, 0.08627451, 0.08627451, 1)
+bg_color = Color(0, 0, 0, 0.78431374)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_m0jmf"]
 content_margin_left = 4.0
@@ -21,7 +21,7 @@ border_width_left = 2
 border_width_top = 2
 border_width_right = 2
 border_width_bottom = 2
-border_color = Color(0.129412, 0.588235, 0.952941, 1)
+border_color = Color(1, 0.30980393, 0.30980393, 1)
 expand_margin_left = 2.0
 expand_margin_top = 2.0
 expand_margin_right = 2.0
@@ -58,14 +58,6 @@ corner_radius_bottom_left = 6
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_jbhdc"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_byekl"]
-content_margin_left = 8.0
-content_margin_top = 4.0
-content_margin_right = 8.0
-content_margin_bottom = 4.0
-bg_color = Color(0, 0, 0, 0.5019608)
-corner_radius_bottom_left = 10
-
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qg106"]
 content_margin_left = 4.0
 content_margin_top = 4.0
@@ -97,6 +89,13 @@ expand_margin_left = 2.0
 expand_margin_top = 2.0
 expand_margin_right = 2.0
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_byekl"]
+content_margin_left = 8.0
+content_margin_top = 4.0
+content_margin_right = 8.0
+content_margin_bottom = 4.0
+bg_color = Color(0, 0, 0, 0.2509804)
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jbhdc"]
 content_margin_left = 8.0
 content_margin_top = 4.0
@@ -105,6 +104,8 @@ content_margin_bottom = 4.0
 bg_color = Color(0.211765, 0.211765, 0.211765, 1)
 corner_radius_top_left = 6
 corner_radius_top_right = 6
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_5ay1h"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oeey1"]
 bg_color = Color(1, 0.34901962, 0.31764707, 1)
@@ -119,10 +120,6 @@ content_margin_top = 6.0
 content_margin_right = 6.0
 content_margin_bottom = 6.0
 bg_color = Color(0, 0, 0, 0.78431374)
-corner_radius_top_left = 10
-corner_radius_top_right = 10
-corner_radius_bottom_right = 10
-corner_radius_bottom_left = 10
 
 [sub_resource type="StyleBoxLine" id="StyleBoxLine_1r5bi"]
 color = Color(0, 0, 0, 0.2509804)
@@ -157,8 +154,11 @@ variation_opentype = {
 2003265652: 700
 }
 
+[sub_resource type="SystemFont" id="SystemFont_yxoqv"]
+
 [resource]
 resource_name = "GlobalTheme"
+default_font = SubResource("SystemFont_yxoqv")
 default_font_size = 14
 AcceptDialog/styles/panel = SubResource("StyleBoxFlat_yxoqv")
 Button/colors/font_color = Color(0.8, 0.8, 0.8, 1)
@@ -204,7 +204,7 @@ LineEdit/colors/selection_color = Color(0.129412, 0.588235, 0.952941, 1)
 LineEdit/constants/caret_width = 1
 LineEdit/font_sizes/font_size = 12
 LineEdit/styles/focus = SubResource("StyleBoxFlat_m0jmf")
-LineEdit/styles/normal = SubResource("StyleBoxFlat_byekl")
+LineEdit/styles/normal = SubResource("StyleBoxFlat_v5q2j")
 MenuButton/colors/font_color = Color(0.8, 0.8, 0.8, 1)
 MenuButton/colors/font_focus_color = Color(0.8, 0.8, 0.8, 1)
 MenuButton/colors/font_hover_color = Color(0.8, 0.8, 0.8, 1)
@@ -221,6 +221,7 @@ OptionButton/styles/focus = SubResource("StyleBoxFlat_0kqwu")
 OptionButton/styles/hover = SubResource("StyleBoxFlat_byekl")
 OptionButton/styles/normal = SubResource("StyleBoxFlat_byekl")
 OptionButton/styles/pressed = SubResource("StyleBoxFlat_jbhdc")
+PanelContainer/styles/panel = SubResource("StyleBoxEmpty_5ay1h")
 PopupMenu/colors/font_color = Color(0.8, 0.8, 0.8, 1)
 PopupMenu/colors/font_hover_color = Color(1, 1, 1, 1)
 PopupMenu/colors/font_separator_color = Color(0.8, 0.8, 0.8, 1)

@@ -1,5 +1,11 @@
 [gd_resource type="Theme" format=3 uid="uid://y64oynrvcrlw"]
 
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_rypel"]
+content_margin_left = 8.0
+content_margin_top = 6.0
+content_margin_right = 8.0
+content_margin_bottom = 6.0
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1juwm"]
 bg_color = Color(1, 1, 1, 0.2509804)
 
@@ -29,46 +35,14 @@ content_margin_top = 4.0
 content_margin_right = 8.0
 content_margin_bottom = 4.0
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ui57e"]
-content_margin_left = 4.0
-content_margin_top = 4.0
-content_margin_right = 4.0
-content_margin_bottom = 4.0
-bg_color = Color(0, 0, 0, 0.2509804)
-draw_center = false
-border_width_left = 2
-border_width_top = 2
-border_width_right = 2
-border_width_bottom = 2
-border_color = Color(0.129412, 0.588235, 0.952941, 1)
-corner_radius_top_left = 6
-corner_radius_top_right = 6
-corner_radius_bottom_right = 6
-corner_radius_bottom_left = 6
-expand_margin_left = 2.0
-expand_margin_top = 2.0
-expand_margin_right = 2.0
-expand_margin_bottom = 2.0
-
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yxwix"]
-content_margin_left = 8.0
-content_margin_top = 4.0
-content_margin_right = 8.0
-content_margin_bottom = 4.0
-bg_color = Color(0.08627451, 0.08627451, 0.08627451, 0.2509804)
-corner_radius_top_left = 6
-corner_radius_top_right = 6
-corner_radius_bottom_right = 6
-corner_radius_bottom_left = 6
-
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nen57"]
 content_margin_left = 6.0
 content_margin_top = 6.0
 content_margin_right = 6.0
 content_margin_bottom = 6.0
-bg_color = Color(0.12156863, 0.12156863, 0.12156863, 0.2509804)
-
-[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_it5bq"]
+bg_color = Color(0, 0, 0, 0.2509804)
+border_width_bottom = 2
+border_color = Color(0, 0, 0, 0.5019608)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_p3aol"]
 bg_color = Color(1, 1, 1, 0.2509804)
@@ -80,7 +54,8 @@ expand_margin_left = 1.0
 expand_margin_right = 1.0
 
 [resource]
-resource_name = "RibbonTheme"
+resource_name = "TopAreaTheme"
+Button/styles/disabled = SubResource("StyleBoxEmpty_rypel")
 Button/styles/hover = SubResource("StyleBoxFlat_1juwm")
 Button/styles/normal = SubResource("StyleBoxEmpty_ohlc5")
 Button/styles/pressed = SubResource("StyleBoxFlat_blgnk")
@@ -89,9 +64,6 @@ CheckBox/styles/hover = SubResource("StyleBoxFlat_40iam")
 CheckBox/styles/hover_pressed = SubResource("StyleBoxFlat_40iam")
 CheckBox/styles/normal = SubResource("StyleBoxEmpty_40iam")
 CheckBox/styles/pressed = SubResource("StyleBoxEmpty_40iam")
-LineEdit/styles/focus = SubResource("StyleBoxFlat_ui57e")
-LineEdit/styles/normal = SubResource("StyleBoxFlat_yxwix")
 PanelContainer/styles/panel = SubResource("StyleBoxFlat_nen57")
-PopupPanel/styles/panel = SubResource("StyleBoxEmpty_it5bq")
 VSeparator/constants/separation = 8
 VSeparator/styles/separator = SubResource("StyleBoxFlat_p3aol")
