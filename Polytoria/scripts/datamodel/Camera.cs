@@ -1090,31 +1090,12 @@ public sealed partial class Camera : Dynamic
 		Vector3 currentPos = GDNode3D.GlobalPosition;
 		Vector3 toCamera = currentPos - center;
 
-		Vector3 currentDir =
-			toCamera.Length() < 0.1f
-				? new Vector3(1, 1, 1).Normalized()
-				: toCamera.Normalized();
-
-		Vector3 targetPosition = center + currentDir * distance;
-
-		Transform3D targetTransform =
-			new Transform3D(Basis.Identity, targetPosition)
-				.LookingAt(center, Vector3.Up);
-
-		Quaternion targetRotation =
-			targetTransform.Basis.GetRotationQuaternion();
+		Vector3 targetPosition = center + (GDNode3D.Quaternion * Vector3.Back) * distance;
 
 		for (int i = 0; i < 30; i++)
 		{
 			GDNode3D.GlobalPosition =
 				GDNode3D.GlobalPosition.Lerp(targetPosition, 0.15f);
-
-			Quaternion currentRotation =
-				GDNode3D.GlobalBasis.GetRotationQuaternion();
-
-			GDNode3D.GlobalBasis = new Basis(
-				currentRotation.Slerp(targetRotation, 0.15f)
-			);
 
 			await GDNode3D.ToSignal(
 				GDNode3D.GetTree(),
